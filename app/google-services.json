@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "264876735870",
+    "project_id": "agriculturalloansystem-e174d",
+    "storage_bucket": "agriculturalloansystem-e174d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:264876735870:android:5b689a2a23afcdb565072f",
+        "android_client_info": {
+          "package_name": "com.example.agriculturalloansystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcbRuePLmbyaa_4bdeRhpJBCrbHKuB6FE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
